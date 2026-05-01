@@ -1,19 +1,19 @@
-# 🍕 Pizza Catalog - Menuja Digjitale
+# 🍕 Pizza Catalog - Digital Menu
 
-Një platformë moderne dhe interaktive për prezantimin e menusë së një picerie. E ndërtuar me teknologjitë më të fundit të web-it për të ofruar një përvojë premium për përdoruesit.
+A modern and interactive platform for showcasing a pizzeria's menu. Built with the latest web technologies to provide a premium user experience.
 
 ![Pizza Catalog Preview](https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80)
 
-## ✨ Veçoritë (Features)
+## ✨ Features
 
-- 🚀 **Performancë e Lartë**: E ndërtuar me Vite dhe React për shpejtësi maksimale.
-- 🎨 **Dizajn Modern**: Ndërfaqe përdoruesi (UI) elegante me fokus te estetika dhe thjeshtësia.
-- 📱 **Responsive**: E optimizuar plotësisht për të gjitha pajisjet (Celular, Tablet, Desktop).
-- 🍕 **Menu e Plotë**: Kategorizim i qartë për Pica, Sanduiçë dhe Kalzone.
-- 🪄 **Animacione**: Tranzicione të buta duke përdorur Framer Motion.
-- 🔍 **Detaje të Pasura**: Çmimet, përbërësit dhe etiketat për çdo produkt.
+- 🚀 **High Performance**: Built with Vite and React for maximum speed.
+- 🎨 **Modern Design**: Elegant User Interface (UI) focused on aesthetics and simplicity.
+- 📱 **Fully Responsive**: Optimized for all devices (Mobile, Tablet, Desktop).
+- 🍕 **Comprehensive Menu**: Clear categorization for Pizzas, Sandwiches, and Calzones.
+- 🪄 **Animations**: Smooth transitions using Framer Motion.
+- 🔍 **Rich Details**: Pricing, ingredients, and tags for every product.
 
-## 🛠️ Teknologjitë (Tech Stack)
+## 🛠️ Tech Stack
 
 - **Frontend**: [React 19](https://react.dev/)
 - **Build Tool**: [Vite](https://vitejs.dev/)
@@ -21,50 +21,50 @@ Një platformë moderne dhe interaktive për prezantimin e menusë së një pice
 - **Icons**: [Lucide React](https://lucide.dev/)
 - **Styling**: Vanilla CSS (Custom UI components)
 
-## 🚀 Fillimi i Shpejtë (Getting Started)
+## 🚀 Getting Started
 
-Ndiqni këto hapa për të ekzekutuar projektin lokalisht:
+Follow these steps to run the project locally:
 
-### 1. Klono projektin
+### 1. Clone the project
 ```bash
 git clone https://github.com/btare99/Pizza-Catalog.git
 cd Pizza-Catalog
 ```
 
-### 2. Instalo varësitë
+### 2. Install dependencies
 ```bash
 npm install
 ```
 
-### 3. Nis serverin e zhvillimit
+### 3. Start development server
 ```bash
 npm run dev
 ```
 
-### 4. Build për produksion
+### 4. Build for production
 ```bash
 npm run build
 ```
 
-## 📂 Struktura e Projektit
+## 📂 Project Structure
 
 ```text
 pizzeria/
-├── public/          # Skedarët statikë dhe ikonat
+├── public/          # Static assets and icons
 ├── src/
-│   ├── assets/      # Imazhet dhe logot
-│   ├── components/  # Komponentët e React (Navbar, Hero, Menu, Footer)
-│   ├── data.js      # Të dhënat e menusë
-│   ├── App.jsx      # Struktura kryesore
-│   └── main.jsx     # Pika e hyrjes (Entry point)
+│   ├── assets/      # Images and logos
+│   ├── components/  # React components (Navbar, Hero, Menu, Footer)
+│   ├── data.js      # Menu data
+│   ├── App.jsx      # Main application structure
+│   └── main.jsx     # Entry point
 ├── index.html
 └── package.json
 ```
 
-## 📄 Licenca
+## 📄 License
 
-Ky projekt është i hapur për përdorim sipas licencës MIT.
+This project is open-source and available under the MIT License.
 
 ---
 
-Punuar me ❤️ nga [Btare99](https://github.com/btare99)
+Made with ❤️ by [Btare99](https://github.com/btare99)
